@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">Bingo Scanner</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="mode">Mode</string>
+    <string name="manual">Manual</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="free_space">FREE</string>
+    <string name="pro_badge">PRO</string>
+
+    <!-- Bingo Styles -->
+    <string name="style_75_name">Bingo 75 (Standard)</string>
+    <string name="style_75_desc">75 balls (B: 1-15, I: 16-30, N: 31-45, G: 46-60, O: 61-75)</string>
+    <string name="style_90_name">Bingo 90 (Custom)</string>
+    <string name="style_90_desc">90 balls (B: 1-18, I: 19-36, N: 37-54, G: 55-72, O: 73-90)</string>
+
+    <!-- Home Screen -->
+    <string name="home_empty_title">No Bingo cards yet</string>
+    <string name="home_empty_desc">Scan your Bingo cards with the camera or enter them manually to track called numbers automatically.</string>
+    <string name="home_your_cards">Your Cards (%1$d)</string>
+    <string name="home_scan">Scan</string>
+    <string name="home_scan_ocr">Scan OCR</string>
+    <string name="home_play_bingo">Play Bingo</string>
+    <string name="home_continue_game">Continue (%1$d)</string>
+    <string name="home_config_title">Bingo Settings</string>
+    <string name="home_config_desc">Select the Bingo format used for OCR scanning and number validation:</string>
+    <string name="home_card_numbers">%1$d/24 numbers</string>
+    <string name="home_card_missing">• Missing %1$d</string>
+    <string name="default_card_name">Card %1$d</string>
+
+    <!-- Remove Ads / Billing -->
+    <string name="remove_ads_button">No Ads</string>
+    <string name="remove_ads_title">Remove Ads Forever</string>
+    <string name="remove_ads_desc">Enjoy Bingo Scanner with zero banners or full-screen ads. One-time purchase linked to your Google Play account.</string>
+    <string name="remove_ads_buy">Remove Ads (%1$s)</string>
+    <string name="remove_ads_buy_no_price">Remove Ads (One-time)</string>
+    <string name="remove_ads_restore">Restore Purchase</string>
+    <string name="billing_success">Thank you! Ads have been permanently removed.</string>
+    <string name="billing_pending">Your purchase is pending confirmation from Google Play.</string>
+    <string name="billing_restored">Purchase restored! Ads are disabled.</string>
+    <string name="billing_no_purchases">No previous purchases were found on this account.</string>
+    <string name="billing_unavailable">Google Play Store is not available right now. Try again later.</string>
+    <string name="billing_error">Could not complete the purchase. Please try again.</string>
+
+    <!-- Camera Screen -->
+    <string name="camera_title">Scan Card</string>
+    <string name="camera_permission_needed">Camera permission is required to scan cards</string>
+    <string name="camera_permission_waiting">Please grant camera permission…</string>
+    <string name="camera_gallery">Load from gallery</string>
+    <string name="camera_torch_on">Turn flashlight on</string>
+    <string name="camera_torch_off">Turn flashlight off</string>
+    <string name="camera_live_complete">Full card detected (24/24)!</string>
+    <string name="camera_live_almost">Almost ready: %1$d/24 numbers detected</string>
+    <string name="camera_live_detecting">Live scan: %1$d/24 numbers</string>
+    <string name="camera_live_hint">Align the numbers inside the grid</string>
+    <string name="camera_focus_tip">Tap screen to focus • Avoid glare</string>
+    <string name="camera_analyzing">Analyzing card…</string>
+    <string name="camera_multipass">Multi-pass OCR</string>
+    <string name="camera_use_fast">Use quick scan (%1$d/24)</string>
+    <string name="camera_use_short">Use (%1$d/24)</string>
+    <string name="camera_capture">Take photo</string>
+    <string name="camera_open_error">Could not open image</string>
+    <string name="camera_process_error">Error processing image</string>
+    <string name="camera_read_error">Error reading photo</string>
+    <string name="camera_ocr_error">OCR error. Please enter manually.</string>
+    <string name="camera_capture_error">Error capturing photo</string>
+
+    <!-- Verify Screen -->
+    <string name="verify_edit_title">Edit Card</string>
+    <string name="verify_new_title">Verify Card</string>
+    <string name="verify_valid_cells">%1$d/24 valid cells • %2$s</string>
+    <string name="verify_rescan">Re-scan</string>
+    <string name="verify_ocr_all_ok">Great! All 24 numbers were detected. Review quickly before saving.</string>
+    <string name="verify_ocr_partial">Scanner detected %1$d/24 numbers. Tap any empty or highlighted cell to edit.</string>
+    <string name="verify_card_name_label">Card Name</string>
+    <string name="verify_card_name_hint">E.g. Card #1 (Blue)</string>
+    <string name="verify_warn_empty">%1$d empty cell(s)</string>
+    <string name="verify_warn_duplicates">duplicate numbers in the same column</string>
+    <string name="verify_warn_range">numbers outside their column range</string>
+    <string name="verify_warn_prefix">Check: %1$s.</string>
+    <string name="verify_save_card">Save Card</string>
+
+    <!-- Game Screen -->
+    <string name="game_title">Bingo Game</string>
+    <string name="game_balls_called">%1$d/%2$d balls called</string>
+    <string name="game_view_large">Large view</string>
+    <string name="game_view_grid">View all cards</string>
+    <string name="game_prizes_icon">Claimed prizes</string>
+    <string name="game_reset_icon">Reset game</string>
+    <string name="game_input_placeholder">Number (1-%1$d)</string>
+    <string name="game_call_button">Call</string>
+    <string name="game_invalid_number">Enter a number between 1 and %1$d</string>
+    <string name="game_already_called">Number %1$d was already called</string>
+    <string name="game_prizes_header">Prizes (tap if already won):</string>
+    <string name="game_prizes_active">%1$d active</string>
+    <string name="game_called_label">Called:</string>
+    <string name="game_called_side_header">Called numbers (%1$d) • tap to undo</string>
+    <string name="game_no_cards">No cards to play. Go back and add at least one.</string>
+    <string name="game_prize_won_chip">%1$s (Won)</string>
+    <string name="game_prizes_dialog_title">Game Prizes</string>
+    <string name="game_prizes_dialog_desc">Mark prizes that were ALREADY won so alerts for them are muted in this round:</string>
+    <string name="game_prize_status_won">Already won</string>
+    <string name="game_prize_status_active">Active</string>
+    <string name="game_reset_title">Reset game?</string>
+    <string name="game_reset_message">All called numbers will be cleared and all prizes (First 5, Line, etc.) will be reactivated. Your saved cards will remain safe.</string>
+    <string name="game_reset_confirm">Reset</string>
+    <string name="game_notif_ok">Got it!</string>
+    <string name="game_notif_mark_won">Mark \"%1$s\" as already won</string>
+
+    <!-- Card badges -->
+    <string name="card_first_five_progress">• 1st 5: %1$d/5</string>
+    <string name="card_line_singular">• %1$d Line</string>
+    <string name="card_line_plural">• %1$d Lines</string>
+    <string name="card_badge_bingo">BINGO!</string>
+    <string name="card_badge_line">LINE</string>
+    <string name="card_badge_one_away">1 AWAY</string>
+
+    <!-- Prizes -->
+    <string name="prize_five_display">First 5 Numbers</string>
+    <string name="prize_five_short">First 5</string>
+    <string name="prize_five_desc">Mark 5 real numbers on the card (excluding FREE center)</string>
+    <string name="prize_quina_display">Line (Quina)</string>
+    <string name="prize_quina_short">Line</string>
+    <string name="prize_quina_desc">Complete any horizontal, vertical, or diagonal line</string>
+    <string name="prize_double_display">Double Line</string>
+    <string name="prize_double_short">2 Lines</string>
+    <string name="prize_double_desc">Complete two different lines on the same card</string>
+    <string name="prize_corners_display">4 Corners</string>
+    <string name="prize_corners_short">4 Corners</string>
+    <string name="prize_corners_desc">Mark all four corners of the card</string>
+    <string name="prize_full_display">Full Card</string>
+    <string name="prize_full_short">Full Card</string>
+    <string name="prize_full_desc">Complete every number on the card (Bingo)</string>
+
+    <!-- Notifications -->
+    <string name="notif_five_title">First 5 Numbers!</string>
+    <string name="notif_five_msg">Card \"%1$s\" reached 5 marked numbers (excluding center).</string>
+    <string name="notif_row_title">Line! (Horizontal)</string>
+    <string name="notif_row_msg">Row %1$d completed on card \"%2$s\".</string>
+    <string name="notif_col_title">Line! (Vertical)</string>
+    <string name="notif_col_msg">Column %1$s completed on card \"%2$s\".</string>
+    <string name="notif_diag_title">Line! (Diagonal)</string>
+    <string name="notif_diag_main_msg">Main diagonal completed on card \"%1$s\".</string>
+    <string name="notif_diag_sec_msg">Secondary diagonal completed on card \"%1$s\".</string>
+    <string name="notif_double_title">Double Line!</string>
+    <string name="notif_double_msg">Card \"%1$s\" completed %2$d lines.</string>
+    <string name="notif_corners_title">4 Corners!</string>
+    <string name="notif_corners_msg">Card \"%1$s\" completed all four corners.</string>
+    <string name="notif_full_title">FULL CARD!</string>
+    <string name="notif_full_msg">Card \"%1$s\" is completely full. BINGO!</string>
+</resources>

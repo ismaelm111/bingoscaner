@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist scanner brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,38 L28,31 Q28,28 31,28 L38,28"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,28 L77,28 Q80,28 80,31 L80,38"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,70 L28,77 Q28,80 31,80 L38,80"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,80 L77,80 Q80,80 80,77 L80,70"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+    <!-- 3x3 minimalist Bingo tiles -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M35,35 h10 v10 h-10 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M49,35 h10 v10 h-10 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M63,35 h10 v10 h-10 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M63,49 h10 v10 h-10 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M35,63 h10 v10 h-10 z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M63,63 h10 v10 h-10 z" />
+    <!-- Center star -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,48 L55.8,52.2 L60.3,52.6 L56.8,55.5 L57.9,60 L54,57.6 L50.1,60 L51.2,55.5 L47.7,52.6 L52.2,52.2 Z" />
+    <!-- Scan line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,54 L77,54"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,154 @@
+<resources>
+    <string name="app_name">Bingo Scanner</string>
+    <string name="back">Voltar</string>
+    <string name="close">Fechar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="done">Pronto</string>
+    <string name="mode">Modo</string>
+    <string name="manual">Manual</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Excluir</string>
+    <string name="free_space">LIVRE</string>
+    <string name="pro_badge">PRO</string>
+
+    <!-- Estilos de Bingo -->
+    <string name="style_75_name">Bingo 75 (Padrão)</string>
+    <string name="style_75_desc">75 bolas (B: 1-15, I: 16-30, N: 31-45, G: 46-60, O: 61-75)</string>
+    <string name="style_90_name">Bingo 90 (Personalizado)</string>
+    <string name="style_90_desc">90 bolas (B: 1-18, I: 19-36, N: 37-54, G: 55-72, O: 73-90)</string>
+
+    <!-- Início -->
+    <string name="home_empty_title">Nenhuma cartela registrada</string>
+    <string name="home_empty_desc">Escaneie suas cartelas de Bingo com a câmera ou digite manualmente para acompanhar os números sorteados.</string>
+    <string name="home_your_cards">Suas Cartelas (%1$d)</string>
+    <string name="home_scan">Escanear</string>
+    <string name="home_scan_ocr">Escanear OCR</string>
+    <string name="home_play_bingo">Jogar Bingo</string>
+    <string name="home_continue_game">Continuar (%1$d)</string>
+    <string name="home_config_title">Configurações do Bingo</string>
+    <string name="home_config_desc">Selecione o formato de Bingo para o OCR e validação das casas:</string>
+    <string name="home_card_numbers">%1$d/24 números</string>
+    <string name="home_card_missing">• Faltam %1$d</string>
+    <string name="default_card_name">Cartela %1$d</string>
+
+    <!-- Remover anúncios / Billing -->
+    <string name="remove_ads_button">Sem anúncios</string>
+    <string name="remove_ads_title">Remover anúncios para sempre</string>
+    <string name="remove_ads_desc">Use o Bingo Scanner sem banners nem anúncios em tela cheia. Compra única vinculada à sua conta Google Play.</string>
+    <string name="remove_ads_buy">Remover anúncios (%1$s)</string>
+    <string name="remove_ads_buy_no_price">Remover anúncios (Compra única)</string>
+    <string name="remove_ads_restore">Restaurar compra</string>
+    <string name="billing_success">Obrigado! Os anúncios foram removidos permanentemente.</string>
+    <string name="billing_pending">Sua compra está aguardando confirmação do Google Play.</string>
+    <string name="billing_restored">Compra restaurada! Os anúncios foram desativados.</string>
+    <string name="billing_no_purchases">Nenhuma compra anterior encontrada nesta conta.</string>
+    <string name="billing_unavailable">Google Play Store indisponível no momento. Tente novamente mais tarde.</string>
+    <string name="billing_error">Não foi possível concluir a compra. Tente novamente.</string>
+
+    <!-- Câmera -->
+    <string name="camera_title">Escanear Cartela</string>
+    <string name="camera_permission_needed">Permissão de câmera necessária para escanear</string>
+    <string name="camera_permission_waiting">Conceda permissão de câmera…</string>
+    <string name="camera_gallery">Carregar da galeria</string>
+    <string name="camera_torch_on">Ligar lanterna</string>
+    <string name="camera_torch_off">Desligar lanterna</string>
+    <string name="camera_live_complete">Cartela completa detectada (24/24)!</string>
+    <string name="camera_live_almost">Quase pronta: %1$d/24 números detectados</string>
+    <string name="camera_live_detecting">Leitura ao vivo: %1$d/24 números</string>
+    <string name="camera_live_hint">Alinhe os números dentro da grade</string>
+    <string name="camera_focus_tip">Toque na tela para focar • Evite reflexos</string>
+    <string name="camera_analyzing">Analisando cartela…</string>
+    <string name="camera_multipass">OCR multi-etapas</string>
+    <string name="camera_use_fast">Usar leitura rápida (%1$d/24)</string>
+    <string name="camera_use_short">Usar (%1$d/24)</string>
+    <string name="camera_capture">Tirar foto</string>
+    <string name="camera_open_error">Não foi possível abrir a imagem</string>
+    <string name="camera_process_error">Erro ao processar a imagem</string>
+    <string name="camera_read_error">Erro ao ler a foto</string>
+    <string name="camera_ocr_error">Erro no OCR. Digite manualmente.</string>
+    <string name="camera_capture_error">Erro ao capturar foto</string>
+
+    <!-- Verificar -->
+    <string name="verify_edit_title">Editar Cartela</string>
+    <string name="verify_new_title">Verificar Cartela</string>
+    <string name="verify_valid_cells">%1$d/24 casas válidas • %2$s</string>
+    <string name="verify_rescan">Re-escanear</string>
+    <string name="verify_ocr_all_ok">Excelente! Todos os 24 números foram reconhecidos. Confira rapidamente antes de salvar.</string>
+    <string name="verify_ocr_partial">O scanner detectou %1$d/24 números. Toque em qualquer casa vazia ou destacada para corrigir.</string>
+    <string name="verify_card_name_label">Nome da Cartela</string>
+    <string name="verify_card_name_hint">Ex: Cartela #1 (Azul)</string>
+    <string name="verify_warn_empty">%1$d casa(s) vazia(s)</string>
+    <string name="verify_warn_duplicates">números duplicados na mesma coluna</string>
+    <string name="verify_warn_range">números fora da faixa da coluna</string>
+    <string name="verify_warn_prefix">Verifique: %1$s.</string>
+    <string name="verify_save_card">Salvar Cartela</string>
+
+    <!-- Partida -->
+    <string name="game_title">Partida de Bingo</string>
+    <string name="game_balls_called">%1$d/%2$d bolas sorteadas</string>
+    <string name="game_view_large">Visão grande</string>
+    <string name="game_view_grid">Ver todas as cartelas</string>
+    <string name="game_prizes_icon">Prêmios já ganhos</string>
+    <string name="game_reset_icon">Reiniciar partida</string>
+    <string name="game_input_placeholder">Número (1-%1$d)</string>
+    <string name="game_call_button">Marcar</string>
+    <string name="game_invalid_number">Digite um número entre 1 e %1$d</string>
+    <string name="game_already_called">O número %1$d já foi sorteado</string>
+    <string name="game_prizes_header">Prêmios (toque se já ganharam):</string>
+    <string name="game_prizes_active">%1$d ativos</string>
+    <string name="game_called_label">Sorteados:</string>
+    <string name="game_called_side_header">Números sorteados (%1$d) • toque para remover</string>
+    <string name="game_no_cards">Nenhuma cartela para jogar. Volte e adicione uma.</string>
+    <string name="game_prize_won_chip">%1$s (Ganho)</string>
+    <string name="game_prizes_dialog_title">Prêmios da Partida</string>
+    <string name="game_prizes_dialog_desc">Marque os prêmios que JÁ foram ganhos para silenciar os alertas nesta rodada:</string>
+    <string name="game_prize_status_won">Já ganho</string>
+    <string name="game_prize_status_active">Em jogo</string>
+    <string name="game_reset_title">Reiniciar partida?</string>
+    <string name="game_reset_message">Todos os números sorteados serão apagados e todos os prêmios serão reativados. Suas cartelas salvas serão mantidas.</string>
+    <string name="game_reset_confirm">Reiniciar</string>
+    <string name="game_notif_ok">Entendi!</string>
+    <string name="game_notif_mark_won">Marcar \"%1$s\" como já ganho</string>
+
+    <!-- Emblemas da cartela -->
+    <string name="card_first_five_progress">• 5 prim: %1$d/5</string>
+    <string name="card_line_singular">• %1$d Quina</string>
+    <string name="card_line_plural">• %1$d Quinas</string>
+    <string name="card_badge_bingo">BINGO!</string>
+    <string name="card_badge_line">QUINA</string>
+    <string name="card_badge_one_away">FALTA 1</string>
+
+    <!-- Prêmios -->
+    <string name="prize_five_display">5 Primeiros Números</string>
+    <string name="prize_five_short">5 Primeiros</string>
+    <string name="prize_five_desc">Marcar 5 números reais na cartela (sem contar o centro livre)</string>
+    <string name="prize_quina_display">Quina (Linha)</string>
+    <string name="prize_quina_short">Quina</string>
+    <string name="prize_quina_desc">Completar uma linha horizontal, vertical ou diagonal</string>
+    <string name="prize_double_display">Quina Dupla</string>
+    <string name="prize_double_short">2 Quinas</string>
+    <string name="prize_double_desc">Completar duas linhas diferentes na mesma cartela</string>
+    <string name="prize_corners_display">4 Cantos</string>
+    <string name="prize_corners_short">4 Cantos</string>
+    <string name="prize_corners_desc">Marcar os quatro cantos da cartela</string>
+    <string name="prize_full_display">Cartela Cheia</string>
+    <string name="prize_full_short">Cartela Cheia</string>
+    <string name="prize_full_desc">Completar todos os números da cartela (Bingo)</string>
+
+    <!-- Notificações -->
+    <string name="notif_five_title">5 Primeiros Números!</string>
+    <string name="notif_five_msg">A cartela \"%1$s\" completou 5 números marcados (sem contar o centro).</string>
+    <string name="notif_row_title">Quina! (Linha Horizontal)</string>
+    <string name="notif_row_msg">Linha %1$d completa na cartela \"%2$s\".</string>
+    <string name="notif_col_title">Quina! (Linha Vertical)</string>
+    <string name="notif_col_msg">Coluna %1$s completa na cartela \"%2$s\".</string>
+    <string name="notif_diag_title">Quina! (Diagonal)</string>
+    <string name="notif_diag_main_msg">Diagonal principal completa na cartela \"%1$s\".</string>
+    <string name="notif_diag_sec_msg">Diagonal secundária completa na cartela \"%1$s\".</string>
+    <string name="notif_double_title">Quina Dupla!</string>
+    <string name="notif_double_msg">A cartela \"%1$s\" completou %2$d linhas.</string>
+    <string name="notif_corners_title">4 Cantos!</string>
+    <string name="notif_corners_msg">A cartela \"%1$s\" completou os quatro cantos.</string>
+    <string name="notif_full_title">CARTELA CHEIA!</string>
+    <string name="notif_full_msg">A cartela \"%1$s\" está completamente cheia. BINGO!</string>
+</resources>
